@@ -3171,7 +3171,7 @@
     var message = document.getElementById('working-through').value;
     var body = 'Name: ' + name + '\nOrganization: ' + org + '\nEmail: ' + email + '\nRole: ' + role + '\n\nMessage:\n' + message;
     var subject = 'C3 Conversation Request — ' + name + ' (' + org + ')';
-    sendLead('CoffeeCupCollab@gmail.com', subject, { Name: name, Organization: org, Email: email, Role: role, Message: message });
+    sendLead('brycefarmer@gmail.com', subject, { Name: name, Organization: org, Email: email, Role: role, Message: message });
     setTimeout(function() {
       var form = e.target;
       form.style.opacity = '0';
@@ -3310,7 +3310,7 @@
     var email = document.getElementById('wp-email').value;
     var org = document.getElementById('wp-org').value;
     var role = document.getElementById('wp-role').value;
-    sendLead('CoffeeCupCollab@gmail.com', 'White Paper Download — ' + name + ' (' + org + ')', { Name: name, Email: email, Organization: org, Role: role });
+    sendLead('brycefarmer@gmail.com', 'White Paper Download — ' + name + ' (' + org + ')', { Name: name, Email: email, Organization: org, Role: role });
     setTimeout(function() {
       var a = document.createElement('a');
       a.href = PDF_DATA;
